@@ -1,6 +1,6 @@
 # Head House
 ## Diagrama de Espina de Pescado
-![](https://docs.google.com/drawings/u/0/d/sSr87E03qtpS5XM5ZnSzPJQ/image?w=670&h=417&rev=899&ac=1&parent=1bGI4fgZXdSSgAtrHAr0cD4W5HyyHdmIG88WCgbpa7CA)
+![Imagen](https://docs.google.com/drawings/u/0/d/sSr87E03qtpS5XM5ZnSzPJQ/image?w=670&h=417&rev=899&ac=1&parent=1bGI4fgZXdSSgAtrHAr0cD4W5HyyHdmIG88WCgbpa7CA)
 
 ## Declaración de la situación del problema
 Al ver la gran cantidad de casos que se han presentado en Colombia de madres cabeza de hogar y al observar la estadística en Medellín es considerable tratar de reducir el desempleo de estas ya que son tasas demasiado altas; alrededor de 420.000 hogares  tienen como cabeza de familia a una mujer y 96 de ellas buscan autoemplearse y 42 quieren acceder a empleos formales.
