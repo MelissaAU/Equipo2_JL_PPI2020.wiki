@@ -37,11 +37,5 @@ Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas e
 |**Javiera londoño** Profesores interesados en el desarrollo del proyecto de los estudiantes.|Reducir el desempleo de las amas de casa desempleadas.|Facilitar la comunicación de cliente-empleado.| Mejorar la calidad de vida de muchas familias.|
 |**Estudiantes** Personal administrativo interesado en implementar una aplicación que ayude a una problemática social.|Permitir la relación de empresa-empleado.|Obtener una comisión por cada servicio realizado|Permitir una estabilidad económica.|
 
-
-
-
-
-
-
 ## Validación con al menos 5 usuarios
 
