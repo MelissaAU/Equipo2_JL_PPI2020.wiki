@@ -11,29 +11,29 @@ Lo cual es algo preocupante, porque también ocurre el desempleo de estas madres
 ### Personas que usarán el sistema:
 
 ### ⇝Usuarios:
- ⧭ Madres cabeza de familia.
+ - Madres cabeza de familia.
 
 ### ⇝Administradores del sistema:
 
- ⧭ Melissa Álvarez Urrego.
+ - Melissa Álvarez Urrego.
 
- ⧭ Ángela Monsalve Arbeláez.
+ - Ángela Monsalve Arbeláez.
 
- ⧭ Salomé Hincapie Serna.
+ - Salomé Hincapie Serna.
 
- ⧭ Jordanis Holmos Rodriguez.
+ - Jordanis Holmos Rodriguez.
 
 ## Personas interesadas en el sistema:
 
- ⧭ Empresas.
+ - Empresas.
 
- ⧭ Competencia.
+ - Competencia.
 
 ## Entidades:
             
- ⧭ Institución Educativa Javiera Londoño.
+ - Institución Educativa Javiera Londoño.
 
- ⧭ Politecnico Jaime Isaza Cadavid.
+ - Politecnico Jaime Isaza Cadavid.
 
 
 
