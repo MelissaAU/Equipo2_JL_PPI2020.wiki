@@ -2,8 +2,9 @@
 ## Diagrama de Espina de Pescado
 ![Diagrama](https://user-images.githubusercontent.com/66490208/84537489-7b8b3480-acb5-11ea-8964-120fdbd07cfb.png)
 ## Declaración de la situación del problema
-Al ver la gran cantidad de casos que se han presentado en Colombia de madres cabeza de hogar y al observar la estadística en Medellín es considerable tratar de reducir el desempleo de estas ya que son tasas demasiado altas; alrededor de 420.000 hogares  tienen como cabeza de familia a una mujer y 96 de ellas buscan autoemplearse y 42 quieren acceder a empleos formales.
-Recuperado de: [Mujeres en medellín](https://www.kienyke.com/emprendimiento-y-economia/139-mujeres-certificadas-para-el-empleo-en-medellin)
+Se calcula, según datos del Dane, que en el país actualmente hay 22 millones de mujeres, de las cuales el 56 % son madres cabezas de familia y menos de la mitad, el 41,9 %, tiene alguna ocupación laboral fuera del hogar.
+Recuperado de: [12,3 Millones de mujeres en colombia ](https://www.elheraldo.co/colombia/123-millones-de-mujeres-son-cabezas-de-familia-en-colombia-360725)
+Lo cual es algo preocupante, porque también ocurre el desempleo de estas madres cabezas de familia que son amas de casa, las cuales tienen una familia a la cual sostener.
 
 ## Identificación de los interesados
 
