@@ -34,6 +34,10 @@ Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas e
 |-----|-----|-----|-----|
 |**Empresas:** Clientes interesados en los servicios que allí se van a prestar |Crear una aplicación para facilitar el servicio.|Permitir al usuario inscribirse en la app y buscar empleo.|Brindar más oportunidades de trabajo a las madres cabeza de hogar.|
 |**Politécnico** Profesores interesados en brindar asesorías a los administradores.|Dar a conocer la aplicación creada.|Permitir a las empresas o personas que hagan uso de estos servicios, una mejor accesibilidad a estos.|Implementar una herramienta que ayude a la búsqueda de servicios.|
+|**Javiera londoño** Profesores interesados en el desarrollo del proyecto de los estudiantes.|Reducir el desempleo de las amas de casa desempleadas.|Facilitar la comunicación de cliente-empleado.| Mejorar la calidad de vida de muchas familias.|
+|**Estudiantes** Personal administrativo interesado en implementar una aplicación que ayude a una problemática social.|Permitir la relación de empresa-empleado.|Obtener una comisión por cada servicio realizado|Permitir una estabilidad económica.|
+
+
 
 
 
