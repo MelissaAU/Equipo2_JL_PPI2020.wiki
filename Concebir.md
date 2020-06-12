@@ -33,9 +33,7 @@ Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas e
 |Interesado |Necesidades|Características del producto|Beneficios|
 |-----|-----|-----|-----|
 |**Empresas:** Clientes interesados en los servicios que allí se van a prestar |Crear una aplicación para facilitar el servicio.|Permitir al usuario inscribirse en la app y buscar empleo.|Brindar más oportunidades de trabajo a las madres cabeza de hogar.|
-|-----|-----|-----|-----|
-|**Politécnico** Profesores interesados en brindar asesorías a los administradores.|Dar a conocer la aplicación creada.|Permitir a las empresas o personas que hagan uso de estos servicios, una mejor accesibilidad a estos.|
-Implementar una herramienta que ayude a la búsqueda de servicios.|
+|**Politécnico** Profesores interesados en brindar asesorías a los administradores.|Dar a conocer la aplicación creada.|Permitir a las empresas o personas que hagan uso de estos servicios, una mejor accesibilidad a estos.|Implementar una herramienta que ayude a la búsqueda de servicios.|
 
 
 
