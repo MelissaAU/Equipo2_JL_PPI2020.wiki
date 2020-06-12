@@ -29,6 +29,7 @@ Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas e
 |VISIÓN:|
 |-------|
 |Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas el sustento para su familia; Se llama Head House, es una aplicación móvil que permitirá buscar fácilmente trabajos en los cuales se destacan: cocina, manicure y pedicure, aseo, etc. Y al mismo tiempo logren cumplir con sus responsabilidades en sus hogares. En vez de ir por las calles buscando un empleo que generalmente no encuentran, aparte de que esto les quita bastante tiempo, el cual les hace falta  para cuidar de sus familias; Nuestro producto les brindare la comodidad de buscar empleo desde sus casas, eligiendo las horas en las que estén disponibles para trabajar, y poder hacerlo sin descuidar sus hogares.|
+|Interesados||Necesidades||Características del producto||Beneficios|
 
 ## Validación con al menos 5 usuarios
 
