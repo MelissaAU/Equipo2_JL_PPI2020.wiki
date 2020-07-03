@@ -55,4 +55,3 @@ Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas e
 ## Validación con al menos 5 usuarios
 
 ### Validación 1 y 2
-![Validación 1 y 2](https://github.com/MelissaAU/Equipo2_JL_PPI2020/issues/10)
