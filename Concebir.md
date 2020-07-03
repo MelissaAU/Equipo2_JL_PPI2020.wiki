@@ -55,3 +55,4 @@ Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas e
 ## Validación con al menos 5 usuarios
 
 ### Validación 1 y 2
+![Validación 1 y 2](https://user-images.githubusercontent.com/66490208/86490359-bc162500-bd2c-11ea-972d-f15abcd7228d.jpeg)
