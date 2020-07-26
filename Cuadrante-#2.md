@@ -10,7 +10,7 @@
 |**Como** usuario que necesita el servicio **Deseo** calificar el servicio que he solicitado **Para** verificar la calidad de los servicios ofrecidos.|	Calificar el servicio otorgado: **Dado** que como cliente busco un buen servicio **Y** la página está actualizada con datos en tiempo real **Cuando** obtenga un servicio **Entonces** podré calificar la calidad del servicio otorgado **Y** esta se verá reflejada automáticamente en la página.|
 
 # Mapa de Historias de Usuario
-
+![Mapa de historias](https://user-images.githubusercontent.com/66490008/88491490-b648e380-cf68-11ea-96ff-bedda68edec6.jpeg)
 
 
 
