@@ -9,6 +9,9 @@
 |**Como** entidad interesada **Deseo** brindar herramientas para crear una aplicación **Para** resolver una problemática.| Brindar conocimientos para ayudar a la creación de un buen aplicativo: **Dado** que como entidad interesada queremos ayudar a los estudiantes **Y** velar por el buen desarrollo de la aplicación **Cuando** se desarrolle una solución a la problemática **Entonces** se cumplirá el objetivo de enseñanza **Y** así se tendrá un buen resultado.|
 |**Como** usuario que necesita el servicio **Deseo** calificar el servicio que he solicitado **Para** verificar la calidad de los servicios ofrecidos.|	Calificar el servicio otorgado: **Dado** que como cliente busco un buen servicio **Y** la página está actualizada con datos en tiempo real **Cuando** obtenga un servicio **Entonces** podré calificar la calidad del servicio otorgado **Y** esta se verá reflejada automáticamente en la página.|
 
+# Mapa de Historias de Usuario
+
+
 
 
 
