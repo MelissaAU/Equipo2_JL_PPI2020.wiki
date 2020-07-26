@@ -1,6 +1,7 @@
 # Prototipo de baja fidelidad
 [Head House](https://marvelapp.com/prototype/efefigb)
 # Historias de usuario y Criterios de aceptación
--Como madre cabeza de familia y siendo ama de casa
+|----|
+|Como madre cabeza de familia y siendo ama de casa
 Deseo ver la disponibilidad de trabajo
-Para adquirir un -
+Para adquirir un empleo.| 
