@@ -35,7 +35,86 @@ Lo cual es algo preocupante, porque también ocurre el desempleo de estas madres
 
  - Politecnico Jaime Isaza Cadavid.
 
+## Descripción de los interesados
+|Nombre|Maria flores|
+|------|---------|
+|Función|Usuario|
+|Relevancia|Alta|
+|Rol en el sistema|Prestadora de su servicio en un hogar.|
+|Contacto|Maria0040@gmail.com|
+|Responsabilidades|Prestar un servicio a sus clientes de muy buena calidad y usar correctamente la plataforma intermediaria en su trabajo.|
+|Conocimientos|Especialista en estética facial y corporal|
+|Disponibilidad|6 horas - 4 dias a la semana| 
 
+|Nombre|Sara bermudez|
+|------|---------|
+|Función|Usuario|
+|Relevancia|Alta|
+|Rol en el sistema|Persona que solicita el servicio.|
+|Contacto|saritabermu@gmail.com |
+|Responsabilidades|Solicitar un buen servicio de manicure y pedicure y así mismo brindar un buen trato a la persona que le brinde el servicio.|
+|Conocimientos|No compartidos|
+|Disponibilidad|3 horas los miercoles|
+
+|Nombre|Melissa Álvarez Urrego|
+|------|---------|
+|Función|Administrador del servicio|
+|Relevancia|Alta|
+|Rol en el sistema|Estudiante del Politécnico Jaime Isaza Cadavid.|
+|Contacto|melissaalvarezurrego@gmail.com|
+|Responsabilidades|Revisar y asegurar el buen funcionamiento de la aplicación móvil.|
+|Conocimientos|Esta estudiante de bachiller conoce a totalidad la estructura y funcionamiento de la plataforma desarrollada. |
+|Disponibilidad|4 horas – 2 días a la semana. |
+
+|Nombre|Salomé Hincapié Serna. |
+|------|---------|
+|Función|Administrador del sistema|
+|Relevancia|Alta|
+|Rol en el sistema|Estudiante del Politécnico Jaime Isaza Cadavid.|
+|Contacto|salitohpie@gmail.com|
+|Responsabilidades|Revisar y asegurar el buen funcionamiento de la aplicación móvil.|
+|Conocimientos|Esta estudiante de bachiller conoce a totalidad la estructura y funcionamiento de la plataforma desarrollada.|
+|Disponibilidad|4 horas – 2 días a la semana.|
+
+|Nombre|Jordanis Estela Holmos Rodriguez. |
+|------|---------|
+|Función|Administrador del sistema|
+|Relevancia|Alta|
+|Rol en el sistema|Estudiante del Politécnico Jaime Isaza Cadavid.|
+|Contacto|jordanisholmosrodrigues@gmail.com|
+|Responsabilidades|Revisar y asegurar el buen funcionamiento de la aplicación móvil.|
+|Conocimientos|Esta estudiante de bachiller conoce a totalidad la estructura y funcionamiento de la plataforma desarrollada.|
+|Disponibilidad|4 horas – 2 días a la semana.|
+
+|Nombre|Ángela Monsalve Arbélaez|
+|------|---------|
+|Función|Administrador del sistema|
+|Relevancia|Alta|
+|Rol en el sistema|Estudiante del Politécnico Jaime Isaza Cadavid.|
+|Contacto|angelamonsalve2004@gmail.com|
+|Responsabilidades|Revisar y asegurar el buen funcionamiento de la aplicación móvil.|
+|Conocimientos|Esta estudiante de bachiller conoce a totalidad la estructura y funcionamiento de la plataforma desarrollada.|
+|Disponibilidad|4 horas – 2 días a la semana.|
+
+|Nombre|Politecnico Jaime Isaza Cadavid.|
+|------|---------|
+|Función|Entidad|
+|Relevancia|Alta|
+|Rol en el sistema|Impulsar el proyecto.|
+|Contacto|cmtecnica02@elpoli.edu.co|
+|Responsabilidades|Fortalecer conocimientos, fomentando la realización de un buen producto.|
+|Conocimientos|Universidad reconocida por sus buenos educadores y carreras profesionales.|
+|Disponibilidad|Martes y miércoles de 1 a 5 de la tarde, y viernes de 1 a 3 de la tarde.|
+
+|Nombre|Javiera Londoño|
+|------|---------|
+|Función|Entidad|
+|Relevancia|Alta|
+|Rol en el sistema|Apoyar a los estudiantes|
+|Contacto|mediatecnicajavieralnd@gmail.com|
+|Responsabilidades|Apoyar el proceso de los estudiantes.|
+|Conocimientos|Colegio reconocido por su nivel académico y por sus buenos convenios con excelentes universidades.|
+|Disponibilidad|Lunes a viernes de 6 am a 6 pm.|
 
 ## Visión del producto
 Es un servicio para madres cabeza de hogar que tienen que buscar por sí solas el sustento para su familia; Se llama Head House, es una aplicación móvil que permitirá buscar fácilmente trabajos en los cuales se destacan: cocina, manicure y pedicure, aseo, etc. Y al mismo tiempo logren cumplir con sus responsabilidades en sus hogares. En vez de ir por las calles buscando un empleo que generalmente no encuentran, aparte de que esto les quita bastante tiempo, el cual les hace falta  para cuidar de sus familias; Nuestro producto les brindará la comodidad de buscar empleo desde sus casas, eligiendo las horas en las que estén disponibles para trabajar, y poder hacerlo sin descuidar sus hogares. 
