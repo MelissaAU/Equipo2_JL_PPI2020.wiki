@@ -11,6 +11,9 @@
 # Mapa de Historias de Usuario
 ![Mapa de historias](https://user-images.githubusercontent.com/66490008/88491490-b648e380-cf68-11ea-96ff-bedda68edec6.jpeg)
 
+# Flujo de tareas
+![Flujo de tareas](https://user-images.githubusercontent.com/66490008/89471587-2b27d480-d744-11ea-85ae-1f08d96b0ae9.jpeg)
+
 
 
 
