@@ -12,7 +12,7 @@
 ![Mapa de historias](https://user-images.githubusercontent.com/66490008/88491490-b648e380-cf68-11ea-96ff-bedda68edec6.jpeg)
 
 # Flujo de tareas
-![Flujo de tareas](https://user-images.githubusercontent.com/66490008/89471587-2b27d480-d744-11ea-85ae-1f08d96b0ae9.jpeg)
+![Flujo de tareas](https://user-images.githubusercontent.com/66490208/89952632-358a1880-dbf3-11ea-9008-f1be2550b7b4.jpeg)
 
 # Cuadro de Objetos con metodología OOUX
 ![Cuadro de objetos](https://user-images.githubusercontent.com/66490008/89472202-7db5c080-d745-11ea-8aab-b75589a3e8a1.jpeg)
