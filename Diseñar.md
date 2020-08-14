@@ -25,7 +25,7 @@
 # Validación con al menos 5 usuarios
 
 ## Validación 1 y 2
-
+![Validación 1 y 2](https://user-images.githubusercontent.com/66490208/90279590-1bd51500-de2f-11ea-92aa-88e51b9bdaf4.jpeg)
 
  
 
