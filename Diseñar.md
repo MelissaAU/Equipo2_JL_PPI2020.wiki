@@ -22,6 +22,9 @@
 ![Cuadro de objetos](https://user-images.githubusercontent.com/66490008/89472202-7db5c080-d745-11ea-8aab-b75589a3e8a1.jpeg)
 
 
+# Validación con al menos 5 usuarios
+
+## Validación 1 y 2
 
 
  
