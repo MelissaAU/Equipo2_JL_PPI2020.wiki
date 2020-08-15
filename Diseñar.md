@@ -21,6 +21,8 @@
 # Cuadro de Objetos con metodología OOUX
 ![Cuadro de objetos](https://user-images.githubusercontent.com/66490008/89472202-7db5c080-d745-11ea-8aab-b75589a3e8a1.jpeg)
 
+# Prototipo de alta fidelidad
+[Head House](https://marvelapp.com/prototype/123bjf3j/screen/71692410) 
 
 # Validación con al menos 5 usuarios
 
