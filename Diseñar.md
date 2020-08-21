@@ -32,6 +32,9 @@
 ## Validación 3
 ![Validación 3](https://user-images.githubusercontent.com/66490208/90279697-48892c80-de2f-11ea-8e49-c5b87ad27ef3.jpeg) 
 
+## Validación 4 y 5
+![Validación 4 y 5](https://user-images.githubusercontent.com/66490208/90924501-2e15fc80-e3b5-11ea-8cf9-77fa3905c66e.jpeg)
+
  
 
 
