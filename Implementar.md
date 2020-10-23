@@ -1,5 +1,7 @@
 # Modelo Entidad-Relación
-![Modelo E-R](https://user-images.githubusercontent.com/66490208/94954072-29f9f600-04ae-11eb-9f5e-d838e084bce7.jpeg)
+![Modelo E-R](https://user-images.githubusercontent.com/66490208/97007346-e459a780-1506-11eb-853c-81d707b2c230.jpeg)
+# Modelo Relacional
+
 # Inventario servicios del Backend
 
 
