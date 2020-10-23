@@ -3,6 +3,9 @@
 # Modelo Relacional
 ![Modelo Relacional](https://user-images.githubusercontent.com/66490208/97007470-13701900-1507-11eb-9e99-47838ef43b2d.jpeg)
 # Inventario servicios del Backend
+|Nombre: Iniciar sesión |
+|-------|
+|Objetivo: El Usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación|
 
 
 # Video de Navegabilidad y explicación del proyecto
