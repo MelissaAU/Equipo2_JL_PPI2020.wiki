@@ -11,13 +11,22 @@
 |-------|-------|-------|-------|
 |POST|/Iniciosesion|{<br> "Correo": string, <br> "Contraseña":string <br> }|{ <br> "Autenticación":boolean, <br> "Cargo":string <br> }|
 
-|Nombre: Obteniendo un servicio |
+|Nombre: Registrarse |
+|-------|
+|Objetivo: El Usuario ingresará sus datos para existir en la base de datos|
+
+|Método |Url |Parámetros |Datos |
+|-------|-------|-------|-------|
+|GET|/Registrarse|{<br> "Correo": String, <br> "Contraseña":string, <br> "Codigo_tipo_identificación": String, <br> "Documento": String, <br> "Tipo_Usuario": String, <br>}|{ <br> "Registro":Boolean, <br> "Cargo":string <br> }|
+
+
+|Nombre: Agendar Cita |
 |-------|
 |Objetivo: El Usuario dará en obtener servicio y procederá a agendar una cita|
 
 |Método |Url |Parámetros |Datos |
 |-------|-------|-------|-------|
-|GET|/Agendarcita|{ <br> "Documento":int, <br> "Dirección": string, <br> "Nombre": string, <br> "Apellido":string, <br> "Clasedeservicio":string, <br> "ValorS":int <br> }|{ <br> "btnagendar": boolean, <br> "Datoscompletos": boolean, <br> "Nombrevendedor":string <br> }|
+|POST|/Agendarcita|{ <br> "Tipo_Identificación": String, <br> "Documento_Cliente":String, <br> "Codigo_servicio": String, <br> "Fecha": Date, <br> "Documento_Vendedor": String, <br> "Codigo_tipo_Usuario": String, <br> "Tipo_identificación_Vendedor": String <br> }|{ <br> "Confirmación:": Boolean <br> }|
 
 |Nombre: Actualizando servicio |
 |-------|
@@ -25,7 +34,7 @@
 
 |Método |Url |Parámetros |Datos |
 |-------|-------|-------|-------|
-|PUT|/Actualizar|{<br> "Clasedeservicio": string, <br> "Valor": int, <br> "Disponibilidad": string <br> }|{ <br> "btnactualizar":boolean, <br> "Documentovendedor": int <br> }|
+|PUT|/ActualizarServicio|{<br> "Codigo_Servicio": String, <br> "Precio_Servicio": Int, <br> "Descripcción_Servicio": String <br> }|{ <br>  "Actualizado": Boolean <br> }|
 
 |Nombre: Calificando servicio |
 |-------|
@@ -33,7 +42,7 @@
 
 |Método |Url |Parámetros |Datos |
 |-------|-------|-------|-------|
-|POST|/Perfil-calificación|{<br> "Estrellas":int, <br> "Calidad":int, <br> "Comentario":string <br> }|{ <br> "btncalificar": boolean, <br> "DocumentoCliente": int <br> }|
+|POST|/Calificación|{<br> "Calificacion_Servicio": Int, <br> "Calificación_Vendedor":Int, <br> "Calificación_Cliente":Int <br> }|{ <br> "Calificado": String <br> }|
 
 # Video de Navegabilidad y explicación del proyecto
 https://www.youtube.com/watch?v=901N48M6YTg&feature=youtu.be
