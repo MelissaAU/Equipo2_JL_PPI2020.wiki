@@ -1,7 +1,7 @@
 # Modelo Entidad-Relación
 ![Modelo E-R](https://user-images.githubusercontent.com/66490208/97738929-0e820b00-1aad-11eb-8e1d-e8c8b599b3ee.jpeg)
 # Modelo Relacional
-![Modelo Relacional](https://user-images.githubusercontent.com/66490208/97007470-13701900-1507-11eb-9e99-47838ef43b2d.jpeg)
+![Modelo Relacional](https://user-images.githubusercontent.com/66490208/97742287-109a9880-1ab2-11eb-8ef2-8cdf307ef246.jpeg)
 # Inventario servicios del Backend
 |Nombre: Iniciar sesión |
 |-------|
